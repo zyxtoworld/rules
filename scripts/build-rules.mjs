@@ -155,8 +155,13 @@ const builtInRules = {
   apple: [
     'DOMAIN,guzzoni.apple.com',
     'DOMAIN-SUFFIX,smoot.apple.com',
+    'DOMAIN-SUFFIX,siri.apple.com',
+    'DOMAIN,dejavu.apple.com',
+    'DOMAIN,sequoia.apple.com',
+    'DOMAIN,gspe1-ssl.ls.apple.com',
     'DOMAIN,apple-relay.cloudflare.com',
     'DOMAIN,apple-relay.fastly-edge.com',
+    'DOMAIN-SUFFIX,apple-relay.akamaized.net',
     'DOMAIN,cp4.cloudflare.com',
     'DOMAIN,apple-relay.apple.com',
   ],

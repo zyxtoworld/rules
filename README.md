@@ -68,7 +68,7 @@ CI 会固定下载并校验官方 Mihomo `v1.19.32` 转换器。构建脚本会�
 - 除 `direct` 和 `ads` 外，服务策略组统一附加 `NOT RULE-SET,cn` 与 `NOT GEOIP,CN`；即使上游混合列表包含国内条目，也会交给前面的国内直连规则处理。
 - `cloud`：只处理非中国大陆云服务域名/IP；AS20473 的聚合 CIDR 也归入这里，只表示 Vultr/云平台网络，不代表某个具体业务；阿里云盘、百度网盘、腾讯微云等国内网盘归入 `direct`。
 - `ai`：除上游 AI 规则外，补充 RuleGo、SukkaW 和 Claude/Anthropic 服务域名，并统一走 `🤖 AI服务`。
-- `apple`：除上游 Apple 规则外，合并 RuleGo、NobyDa、SukkaW、LM-Firefly、scomper 等 Apple、Siri、Search、Apple Intelligence 和 Private Cloud Compute 主机；非中国大陆 Apple 流量默认优先走代理，`DIRECT` 仍可手动选择。
+- `apple`：除上游 Apple 规则外，合并 RuleGo、NobyDa、SukkaW、LM-Firefly、scomper 等规则，并补充 Siri/搜索与 Apple Intelligence/PCC 主机（`guzzoni`、`siri`、`smoot`、`dejavu`、`sequoia`、Apple Relay、`cp4.cloudflare.com`）；非中国大陆流量走 `🍎 苹果服务`，该组可选手动切换、自动选择、直连及地区组。
 - `speedtest`：使用 MetaCubeX 的 `speedtest` 规则，并受服务规则的非中国流量守卫约束；策略组可独立选择直连、手动切换、自动选择或订阅中实际存在的地区组。
 - `leak`（`🐟 漏网之鱼`）：最终 `MATCH` 兜底策略组可选手动切换、直连、自动选择、故障转移、订阅中实际存在的全部地区组和单个节点；首项仍为手动切换。
 - 除低倍率下载、漏网之鱼及自动选择、手动切换、故障转移等专用组外，功能组共用 `DIRECT`、手动切换、自动选择和全部地区组；保留各组原有选项顺序与默认项。
