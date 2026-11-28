@@ -643,11 +643,20 @@ function createRegionDetector() {
   function isoByText(name) {
     const target = regionTargetText(name);
     const lowerTarget = target.toLowerCase();
+    let firstMatch = null;
     for (const { keyword, code, boundary } of KEYWORD_MATCHERS) {
       // English aliases need letter boundaries so names like "Indiana" do
       // not become India. Digits remain valid delimiters for names like Japan01.
-      if (boundary ? boundary.test(lowerTarget) : lowerTarget.includes(keyword)) return code;
+      if (!(boundary ? boundary.test(lowerTarget) : lowerTarget.includes(keyword))) continue;
+      if (!firstMatch) firstMatch = code;
+      // Explicit Hong Kong, Macau, or Taiwan names outrank a broad China tag.
+      if (
+        (code === 'HK' || code === 'MO' || code === 'TW')
+        && (firstMatch === code || firstMatch === 'CN')
+      ) return code;
+      if (firstMatch !== 'CN') return firstMatch;
     }
+    if (firstMatch) return firstMatch;
     for (const [matcher, code] of PROVIDER_ALIAS) {
       if (matcher.test(target)) return code;
     }

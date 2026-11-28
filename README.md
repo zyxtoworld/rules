@@ -4,7 +4,7 @@
 
 ## 使用方式
 
-ClashMi、Clash Verge Rev、Nikki 等 Mihomo 客户端使用 `rules/mihomo/` 中的规则 provider。节点使用 SS、VMess、VLESS、Trojan、Hysteria 等哪一种协议，不影响规则文件；规则只决定请求进入哪个策略组。若订阅节点名与 `DIRECT`、`REJECT`、策略组或地区组重名，转换脚本只给冲突节点追加 ` (节点)` 后缀，避免 Mihomo 产生重复名称或自引用。
+ClashMi、Clash Verge Rev、Nikki 等 Mihomo 客户端使用 `rules/mihomo/` 中的规则 provider。节点使用 SS、VMess、VLESS、Trojan、Hysteria 等哪一种协议，不影响规则文件；规则只决定请求进入哪个策略组，地区识别中港澳台等具体地区优先于泛化的「中国」标签。若订阅节点名与 `DIRECT`、`REJECT`、策略组或地区组重名，转换脚本只给冲突节点追加 ` (节点)` 后缀，避免 Mihomo 产生重复名称或自引用。
 
 `convert.js` 会直接引用本仓库 GitHub Raw 中的规则文件；规则 provider 仍由隐藏的 `📦 规则下载` 组优先使用 `DIRECT` 下载：
 
