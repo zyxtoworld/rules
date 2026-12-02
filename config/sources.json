@@ -31,7 +31,7 @@
       {"url":"https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/private.list","kind":"list","source":"MetaCubeX/meta-rules-dat: private"}
     ],
     "privacy": [
-      {"url":"https://raw.githubusercontent.com/jadchene/clash-config/main/rulesets/ipcheck.yaml","kind":"clash","source":"jadchene/clash-config: ipcheck"},
+      {"url":"https://raw.githubusercontent.com/MAXLYEN/Openclash-Rule/main/rules/yaml/IPCheck_Domain.yaml","kind":"clash","source":"MAXLYEN/Openclash-Rule: IPCheck_Domain"},
       {"url":"https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/category-stun","kind":"list","source":"v2fly/domain-list-community: category-stun"}
     ],
     "cn": [
