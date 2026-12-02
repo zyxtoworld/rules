@@ -63,14 +63,31 @@ async function main() {
   if (dns?.enable !== true) errors.push('转换器必须启用 DNS');
   if (dns?.ipv6 !== true) errors.push('DNS 必须保留 IPv6 解析');
   if (dns?.['enhanced-mode'] !== 'fake-ip') errors.push('DNS 必须使用 fake-ip 模式');
-  if (dns?.['prefer-h3'] !== true) errors.push('DNS 必须启用 prefer-h3');
+  if (dns?.['prefer-h3'] !== false) errors.push('DNS 不应优先使用 HTTP/3，避免依赖代理 UDP');
   if (!dns?.['fake-ip-range6']) errors.push('DNS 必须配置 fake-ip-range6');
-  if (!dnsServers.some(server => String(server).includes('#🔍 谷歌服务'))) errors.push('默认 DNS 必须通过谷歌策略组代理');
+  if (!dnsServers.some(server => String(server).includes('dns.google') && String(server).includes('#🔍 谷歌服务'))) errors.push('默认 DNS 的 Google DoH 必须通过谷歌策略组代理');
+  if (!dnsServers.some(server => String(server).includes('cloudflare-dns.com') && String(server).includes('#♻️ 自动选择'))) errors.push('默认 DNS 的 Cloudflare DoH 必须通过自动选择组代理');
   if (!Array.isArray(dns?.['proxy-server-nameserver']) || dns['proxy-server-nameserver'].length === 0) errors.push('必须配置 proxy-server-nameserver，避免代理节点解析回退到系统 DNS');
   if (!Array.isArray(dns?.['direct-nameserver']) || dns['direct-nameserver'].some(server => server === 'system')) errors.push('DIRECT DNS 不得使用系统明文解析');
-  for (const key of ['geosite:geolocation-!cn', '+.google.com', '+.googleapis.com', '+.gstatic.com']) {
+  const foreignDns = Array.isArray(dnsPolicies['geosite:geolocation-!cn']) ? dnsPolicies['geosite:geolocation-!cn'] : [];
+  if (!foreignDns.some(server => String(server).includes('dns.google') && String(server).includes('#🔍 谷歌服务'))) {
+    errors.push('非中国域名的 Google DoH 必须通过谷歌策略组代理');
+  }
+  if (!foreignDns.some(server => String(server).includes('cloudflare-dns.com') && String(server).includes('#♻️ 自动选择'))) {
+    errors.push('非中国域名的 Cloudflare DoH 必须通过自动选择组代理');
+  }
+  for (const key of ['+.google.com', '+.googleapis.com', '+.gstatic.com', '+.googleusercontent.com', '+.google.com.hk', '+.youtube.com', '+.recaptcha.net']) {
     const servers = Array.isArray(dnsPolicies[key]) ? dnsPolicies[key] : [];
-    if (!servers.some(server => String(server).includes('#🔍 谷歌服务'))) errors.push(`DNS policy ${key} 必须通过谷歌策略组代理`);
+    if (!servers.some(server => String(server).includes('dns.google') && String(server).includes('#🔍 谷歌服务'))) {
+      errors.push(`DNS policy ${key} 必须通过谷歌策略组使用 Google DoH`);
+    }
+    if (!servers.some(server => String(server).includes('cloudflare-dns.com') && String(server).includes('#♻️ 自动选择'))) {
+      errors.push(`DNS policy ${key} 必须通过自动选择组使用 Cloudflare DoH`);
+    }
+  }
+  const allDnsServers = [...dnsServers, ...Object.values(dnsPolicies).flatMap(servers => Array.isArray(servers) ? servers : [])];
+  if (allDnsServers.some(server => String(server).includes('cloudflare-dns.com') && String(server).includes('#🔍 谷歌服务'))) {
+    errors.push('Cloudflare DoH 不应通过谷歌策略组代理');
   }
 
   const ruleDownloadGroup = (config['proxy-groups'] || []).find(group => group.name === '📦 规则下载');

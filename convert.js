@@ -559,7 +559,7 @@ function createBaseConfig() {
       'enhanced-mode': 'fake-ip',
       'fake-ip-range': '198.18.0.1/16',
       'fake-ip-range6': '2001:2::0/64',
-      'prefer-h3': true,
+      'prefer-h3': false,
       'default-nameserver': ['tls://223.5.5.5', 'tls://1.1.1.1'],
       'nameserver-policy': {
         'geosite:cn,private,apple': [
@@ -568,19 +568,40 @@ function createBaseConfig() {
         ],
         'geosite:geolocation-!cn': [
           `https://dns.google/dns-query#${POLICY.google}`,
-          `https://cloudflare-dns.com/dns-query#${POLICY.google}`
+          `https://cloudflare-dns.com/dns-query#${POLICY.auto}`
         ],
-        '+.google.com': [`https://dns.google/dns-query#${POLICY.google}`, `https://cloudflare-dns.com/dns-query#${POLICY.google}`],
-        '+.googleapis.com': [`https://dns.google/dns-query#${POLICY.google}`, `https://cloudflare-dns.com/dns-query#${POLICY.google}`],
-        '+.gstatic.com': [`https://dns.google/dns-query#${POLICY.google}`, `https://cloudflare-dns.com/dns-query#${POLICY.google}`],
-        '+.googleusercontent.com': [`https://dns.google/dns-query#${POLICY.google}`, `https://cloudflare-dns.com/dns-query#${POLICY.google}`],
-        '+.google.com.hk': [`https://dns.google/dns-query#${POLICY.google}`, `https://cloudflare-dns.com/dns-query#${POLICY.google}`],
-        '+.youtube.com': [`https://dns.google/dns-query#${POLICY.google}`, `https://cloudflare-dns.com/dns-query#${POLICY.google}`],
-        '+.recaptcha.net': [`https://dns.google/dns-query#${POLICY.google}`, `https://cloudflare-dns.com/dns-query#${POLICY.google}`]
+        '+.google.com': [
+          `https://dns.google/dns-query#${POLICY.google}`,
+          `https://cloudflare-dns.com/dns-query#${POLICY.auto}`
+        ],
+        '+.googleapis.com': [
+          `https://dns.google/dns-query#${POLICY.google}`,
+          `https://cloudflare-dns.com/dns-query#${POLICY.auto}`
+        ],
+        '+.gstatic.com': [
+          `https://dns.google/dns-query#${POLICY.google}`,
+          `https://cloudflare-dns.com/dns-query#${POLICY.auto}`
+        ],
+        '+.googleusercontent.com': [
+          `https://dns.google/dns-query#${POLICY.google}`,
+          `https://cloudflare-dns.com/dns-query#${POLICY.auto}`
+        ],
+        '+.google.com.hk': [
+          `https://dns.google/dns-query#${POLICY.google}`,
+          `https://cloudflare-dns.com/dns-query#${POLICY.auto}`
+        ],
+        '+.youtube.com': [
+          `https://dns.google/dns-query#${POLICY.google}`,
+          `https://cloudflare-dns.com/dns-query#${POLICY.auto}`
+        ],
+        '+.recaptcha.net': [
+          `https://dns.google/dns-query#${POLICY.google}`,
+          `https://cloudflare-dns.com/dns-query#${POLICY.auto}`
+        ]
       },
       nameserver: [
         `https://dns.google/dns-query#${POLICY.google}`,
-        `https://cloudflare-dns.com/dns-query#${POLICY.google}`
+        `https://cloudflare-dns.com/dns-query#${POLICY.auto}`
       ],
       'proxy-server-nameserver': [
         'https://doh.pub/dns-query',
