@@ -387,8 +387,6 @@ function buildRules() {
     .join(',');
 
   const rules = [
-    // Reject WPAD auto-discovery before private-network rules can dial it DIRECT.
-    'DOMAIN-REGEX,(?i)^wpad(\\.|$),REJECT',
     // 1. 私有地址先直连，避免被后续 GeoSite/IP 规则误判。
     ...providerRuleSet('private', DIRECT),
     // 2. 严格广告拦截：广告规则优先于所有服务、直连和代理规则。

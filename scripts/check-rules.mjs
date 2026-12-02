@@ -100,12 +100,6 @@ async function main() {
   const privacyRules = config.rules.filter(rule => String(rule).includes('RULE-SET,privacy'));
   const privacyRuleIndex = config.rules.findIndex(rule => String(rule).includes('RULE-SET,privacy'));
   const cnRuleIndex = config.rules.findIndex(rule => String(rule).includes('RULE-SET,cn'));
-  const wpadRuleIndex = config.rules.findIndex(rule => String(rule) === 'DOMAIN-REGEX,(?i)^wpad(\\.|$),REJECT');
-  const privateRuleIndex = config.rules.findIndex(rule => String(rule).includes('RULE-SET,private'));
-  if (wpadRuleIndex < 0) errors.push('rules 必须拒绝 WPAD 自动代理发现');
-  if (wpadRuleIndex >= 0 && privateRuleIndex >= 0 && wpadRuleIndex > privateRuleIndex) {
-    errors.push('WPAD 拒绝规则必须排在私有网络 DIRECT 规则之前');
-  }
   if (privacyRuleIndex < 0) errors.push('rules 必须引用 privacy provider');
   if (privacyRuleIndex >= 0 && cnRuleIndex >= 0 && privacyRuleIndex > cnRuleIndex) errors.push('privacy provider 必须排在 cn provider 之前');
   if (privacyRules.some(rule => !String(rule).endsWith(',🚀 手动切换'))) errors.push('privacy provider 必须统一走 🚀 手动切换，不能走 DIRECT 或独立隐私组');
