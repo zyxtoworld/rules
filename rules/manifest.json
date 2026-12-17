@@ -6,9 +6,9 @@
         "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/google-gemini.list",
         "fetchedUrl": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/google-gemini.list",
         "source": "MetaCubeX/meta-rules-dat: google-gemini",
-        "rules": 57,
-        "bytes": 1484,
-        "sha256": "ecc6be2c78662fbd789d8c1bd0847db549dd011b7f30985e68702c0fd4c825dc"
+        "rules": 58,
+        "bytes": 1491,
+        "sha256": "e444b89cc9b7db9a29d57d4efc8c81c1720178847ff5060edfe53c6e02958edf"
       },
       {
         "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/google-deepmind",
@@ -22,9 +22,9 @@
         "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/category-ai-chat-!cn.list",
         "fetchedUrl": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/category-ai-chat-!cn.list",
         "source": "MetaCubeX/meta-rules-dat: category-ai-chat-!cn",
-        "rules": 237,
-        "bytes": 4673,
-        "sha256": "07ffcd92951b132a12375fed396d34e9ac4d68bfc605117cadad0364ff47cf8b"
+        "rules": 241,
+        "bytes": 4733,
+        "sha256": "33aa84803583e5f736bd676c075cf62ff8d58c856895cb868e7fe27267827a76"
       },
       {
         "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Gemini/Gemini.yaml",
@@ -62,9 +62,9 @@
         "url": "https://ruleset.skk.moe/Clash/non_ip/ai.txt",
         "fetchedUrl": "https://ruleset.skk.moe/Clash/non_ip/ai.txt",
         "source": "SukkaW/Surge: ai",
-        "rules": 60,
-        "bytes": 2200,
-        "sha256": "108f79409ce07e312e00308c5e780c507bf91fd360f7f63bfc74ec37af792398"
+        "rules": 59,
+        "bytes": 2154,
+        "sha256": "9709ac80a9d44ca5d91fca8aa988977d8c166f4cc8f817f14a3545b6a78ea8b6"
       },
       {
         "url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/AI.list",
@@ -108,9 +108,9 @@
         "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/openai.list",
         "fetchedUrl": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/openai.list",
         "source": "MetaCubeX/meta-rules-dat: openai",
-        "rules": 28,
-        "bytes": 649,
-        "sha256": "cefe16fb572e8f7f7c494f941f9aac2ba10488ff298a63ecdfcc8d1be63b0399"
+        "rules": 29,
+        "bytes": 672,
+        "sha256": "7fe182c9abc1bdc1e6214ae92a2c333aedf8053ef73c2962504a2e4b36404066"
       },
       {
         "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/OpenAI/OpenAI.yaml",
@@ -246,7 +246,7 @@
         "source": "MetaCubeX/meta-rules-dat: category-games-cn",
         "rules": 197,
         "bytes": 2784,
-        "sha256": "46dfe2fac2857d17c3752d9562c8f389f92b179afadeb88582987c4a3ddb7118"
+        "sha256": "0b4e05b5e71628217e13e81f6c67f9730ca8d2804951dfdae7bebf365cdf92ca"
       },
       {
         "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/category-entertainment-cn.list",
@@ -254,7 +254,7 @@
         "source": "MetaCubeX/meta-rules-dat: category-entertainment-cn",
         "rules": 741,
         "bytes": 11023,
-        "sha256": "6813d252660c4dd194219ed1470ec81a34eb618090774799e9e63da7e234dd03"
+        "sha256": "5fbaaca3b5c19b0855b7e9b5af938a15354b006ae224d1a6a0d94f5790111028"
       }
     ],
     "geolocation": [
@@ -262,9 +262,9 @@
         "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/geolocation-!cn.list",
         "fetchedUrl": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/geolocation-!cn.list",
         "source": "MetaCubeX/meta-rules-dat: geolocation-!cn",
-        "rules": 27268,
-        "bytes": 457671,
-        "sha256": "ba9bb8b0e31fd7570b3ebbb3022d0cb0a3234c3a608543fda10676c4995b5434"
+        "rules": 27280,
+        "bytes": 457843,
+        "sha256": "015b6934630d467d955191dc853b7032e819b3f7fbd4325bb2861e04d48f42b0"
       }
     ],
     "github": [
@@ -306,7 +306,7 @@
       },
       {
         "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/kraken.list",
-        "fetchedUrl": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/kraken.list",
+        "fetchedUrl": "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/kraken.list",
         "source": "MetaCubeX/meta-rules-dat: kraken",
         "rules": 2,
         "bytes": 25,
@@ -326,7 +326,7 @@
         "source": "MetaCubeX/meta-rules-dat: category-cryptocurrency",
         "rules": 247,
         "bytes": 3853,
-        "sha256": "96a9e86bf7570640eb861e13ff6c317764c2a5c583ec953de7fc2395a58435d8"
+        "sha256": "6d605cdda833e9bd38d689c132262042b4a31f867711d0595929bd83df1c8438"
       },
       {
         "url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/Crypto.list",
@@ -372,9 +372,9 @@
         "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/direct.txt",
         "fetchedUrl": "https://testingcf.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/direct.txt",
         "source": "Loyalsoldier/clash-rules: direct",
-        "rules": 108607,
-        "bytes": 2239352,
-        "sha256": "f1690b61ad8631b0ed41d98e42d421fef9df887bb22bc71b1f44b27edd7b5810"
+        "rules": 108652,
+        "bytes": 2240255,
+        "sha256": "9ebef0c9c74df11be3fb33d05f7c329578e31e362cf38e27ed8d6cf69fc57abe"
       },
       {
         "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/BiliBili/BiliBili.yaml",
@@ -478,17 +478,17 @@
         "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/category-ads-all.list",
         "fetchedUrl": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/category-ads-all.list",
         "source": "MetaCubeX/meta-rules-dat: category-ads-all",
-        "rules": 917,
-        "bytes": 17677,
-        "sha256": "79a28a00d38c915e92e09c16f70abc146095831215bff8aa57af7123bbde5a5c"
+        "rules": 916,
+        "bytes": 17671,
+        "sha256": "573b0d2ef28220ea60d65dac8c60ce81190bc6e38d745d00ad2b8ffec500e49d"
       },
       {
         "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/reject.txt",
         "fetchedUrl": "https://testingcf.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/reject.txt",
         "source": "Loyalsoldier/clash-rules: reject",
-        "rules": 213157,
-        "bytes": 6179503,
-        "sha256": "4dffee2a5bb0e48d2cc94cbb82d14d1391205fd38f8cbd9474f920d6bd61b9f6"
+        "rules": 215720,
+        "bytes": 6258275,
+        "sha256": "cf48135ddabb46db5f29a0b4e771cd582171e80385f6ee4c7f53b9d83f962f6a"
       },
       {
         "url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt",
@@ -502,9 +502,9 @@
         "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-domains.txt",
         "fetchedUrl": "https://testingcf.jsdelivr.net/gh/privacy-protection-tools/anti-AD@master/anti-ad-domains.txt",
         "source": "privacy-protection-tools/anti-AD: anti-ad-domains",
-        "rules": 109502,
-        "bytes": 2112689,
-        "sha256": "d36781e4984c4a8d8019e512d465780d1736fdd9a9c3efda91f1a7121b820679"
+        "rules": 110307,
+        "bytes": 2127750,
+        "sha256": "ebf1b37d2e303fc9b85e6b0faf4fe75e1ffe904cf73be23870b658d1e0b13d8d"
       },
       {
         "url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/Reject/Advertising.list",
@@ -606,9 +606,9 @@
         "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/google.list",
         "fetchedUrl": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/google.list",
         "source": "MetaCubeX/meta-rules-dat: google",
-        "rules": 1085,
-        "bytes": 18697,
-        "sha256": "17080ba175f78191f15aaedeafa1220746c90e7d6eedf43042f70ea7f10924f5"
+        "rules": 1088,
+        "bytes": 18748,
+        "sha256": "e14027828736245ca0d6de72eb793b4971c4b1a9b4e71e802de882c59308633e"
       },
       {
         "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Google/Google.yaml",
@@ -742,7 +742,7 @@
       },
       {
         "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleNews/AppleNews.yaml",
-        "fetchedUrl": "https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/AppleNews/AppleNews.yaml",
+        "fetchedUrl": "https://testingcf.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/AppleNews/AppleNews.yaml",
         "source": "blackmatrix7/ios_rule_script: AppleNews",
         "rules": 2,
         "bytes": 234,
@@ -752,25 +752,25 @@
         "url": "https://ruleset.skk.moe/Clash/non_ip/apple_intelligence.txt",
         "fetchedUrl": "https://ruleset.skk.moe/Clash/non_ip/apple_intelligence.txt",
         "source": "SukkaW/Surge: apple_intelligence",
-        "rules": 6,
-        "bytes": 631,
-        "sha256": "2fc8b47e9504682238dd197e4f99ad8aef6b1182e450febe991c4c9d527bff03"
+        "rules": 5,
+        "bytes": 585,
+        "sha256": "f154b0909bb142758839d02ef916c263200ff76dd88bc5d45751d6585d934eb9"
       },
       {
         "url": "https://ruleset.skk.moe/Clash/non_ip/apple_services.txt",
         "fetchedUrl": "https://ruleset.skk.moe/Clash/non_ip/apple_services.txt",
         "source": "SukkaW/Surge: apple_services",
-        "rules": 26,
-        "bytes": 1157,
-        "sha256": "b667482fb6d54a362d366f64c8cbc7156666e86a6c3d4e78ebd5d902bfd049a9"
+        "rules": 25,
+        "bytes": 1111,
+        "sha256": "1762d571b77f8a9024a7b9111141ee30bdbcb9407e50a064d32f1a0f15904995"
       },
       {
         "url": "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Apple.list",
         "fetchedUrl": "https://testingcf.jsdelivr.net/gh/LM-Firefly/Rules@master/Apple.list",
         "source": "LM-Firefly/Rules: Apple",
-        "rules": 2533,
-        "bytes": 83360,
-        "sha256": "c896f24544bcbbfcec47a7766b12e7a7327337f3d0d79856e6a126615f1e53cc"
+        "rules": 2535,
+        "bytes": 83429,
+        "sha256": "3b5568665a31051f7adcf02c2221692e4ff5bcea407f8fed0585992b8ef1c0f6"
       },
       {
         "url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/Apple/Apple.list",
@@ -1002,7 +1002,7 @@
         "source": "MetaCubeX/meta-rules-dat: category-games-!cn",
         "rules": 884,
         "bytes": 16684,
-        "sha256": "17351106b1a4e7a1b3622cdf98964b2692a5760f9ae9c23dcaa2464bf600def0"
+        "sha256": "fd4de9bb74ad6f13656fca41bfb57f7575cfac16ec65487d400a7e835de5659f"
       },
       {
         "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Steam/Steam.yaml",
@@ -1096,9 +1096,9 @@
         "url": "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Game.list",
         "fetchedUrl": "https://testingcf.jsdelivr.net/gh/LM-Firefly/Rules@master/Game.list",
         "source": "LM-Firefly/Rules: Game",
-        "rules": 548,
-        "bytes": 18949,
-        "sha256": "25a462283ce24582c2cfa7f8a5229d0abba6e129227a75c994eafa93cc2a53d2"
+        "rules": 574,
+        "bytes": 19729,
+        "sha256": "a5d59a282a249a14e7c814fa1d5103c4ac67c5455cfdc5a40688e17fd774e71f"
       },
       {
         "url": "https://raw.githubusercontent.com/peiyingyao/Rule-for-OCD/master/source/rule/PlayStation/PlayStation.list",
@@ -1122,9 +1122,9 @@
         "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/youtube.list",
         "fetchedUrl": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/youtube.list",
         "source": "MetaCubeX/meta-rules-dat: youtube",
-        "rules": 178,
-        "bytes": 2743,
-        "sha256": "e95f241fa4357918fc1066390c352aad750b571ddea15e3421d30c84e947ac10"
+        "rules": 179,
+        "bytes": 2767,
+        "sha256": "d84abbe27a7acddbe1b01138845f73dea54e97203caff143fa92ea99e5e788fa"
       },
       {
         "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/YouTube/YouTube.yaml",
@@ -1176,9 +1176,9 @@
         "url": "https://ruleset.skk.moe/Clash/non_ip/telegram.txt",
         "fetchedUrl": "https://ruleset.skk.moe/Clash/non_ip/telegram.txt",
         "source": "SukkaW/Surge: telegram",
-        "rules": 15,
-        "bytes": 834,
-        "sha256": "c9a9f62feb3215ac8d3583d4d0666ae3000474fdc0a404b4208d643c0a1724ff"
+        "rules": 14,
+        "bytes": 788,
+        "sha256": "eed101296c0c10c7d7644e9cbb9966eccd3559174d736c1cfcb2f8f719eddea7"
       },
       {
         "url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/Telegram.list",
@@ -1220,7 +1220,7 @@
       },
       {
         "url": "https://raw.githubusercontent.com/peiyingyao/Rule-for-OCD/master/source/rule/Twitter/Twitter.list",
-        "fetchedUrl": "https://testingcf.jsdelivr.net/gh/peiyingyao/Rule-for-OCD@master/source/rule/Twitter/Twitter.list",
+        "fetchedUrl": "https://cdn.jsdelivr.net/gh/peiyingyao/Rule-for-OCD@master/source/rule/Twitter/Twitter.list",
         "source": "peiyingyao/Rule-for-OCD: Twitter",
         "rules": 8,
         "bytes": 185,
@@ -1230,7 +1230,7 @@
     "spotify": [
       {
         "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/spotify.list",
-        "fetchedUrl": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/spotify.list",
+        "fetchedUrl": "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/spotify.list",
         "source": "MetaCubeX/meta-rules-dat: spotify",
         "rules": 28,
         "bytes": 624,
@@ -1286,9 +1286,9 @@
         "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/category-entertainment.list",
         "fetchedUrl": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/category-entertainment.list",
         "source": "MetaCubeX/meta-rules-dat: category-entertainment",
-        "rules": 2167,
-        "bytes": 39941,
-        "sha256": "ae68aee98a520f61d82be9689ac53bc5b2814a7cf3daf0e83dc2cfe3a8f9870a"
+        "rules": 2168,
+        "bytes": 39965,
+        "sha256": "b3f97fb2b064d105d58490f5018d6e5019084fab00e889807058db145a00133f"
       },
       {
         "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/hulu.list",
@@ -1420,7 +1420,7 @@
       },
       {
         "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/7tv.list",
-        "fetchedUrl": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/7tv.list",
+        "fetchedUrl": "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/7tv.list",
         "source": "MetaCubeX/meta-rules-dat: 7tv",
         "rules": 2,
         "bytes": 18,
@@ -1606,9 +1606,9 @@
         "url": "https://ruleset.skk.moe/Clash/non_ip/stream.txt",
         "fetchedUrl": "https://ruleset.skk.moe/Clash/non_ip/stream.txt",
         "source": "SukkaW/Surge: stream",
-        "rules": 290,
-        "bytes": 9541,
-        "sha256": "1e51fd1d4d85a88f9b6c734e931ec0b2618187e5c8ba566147462e2b1204a304"
+        "rules": 289,
+        "bytes": 9495,
+        "sha256": "2af0e2718f728e694aeaa63c6f350b24f676073df0384d55f9d04d47741ae36b"
       },
       {
         "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Netflix.list",
@@ -1630,9 +1630,9 @@
         "url": "https://raw.githubusercontent.com/LM-Firefly/Rules/master/GlobalMedia.list",
         "fetchedUrl": "https://testingcf.jsdelivr.net/gh/LM-Firefly/Rules@master/GlobalMedia.list",
         "source": "LM-Firefly/Rules: GlobalMedia",
-        "rules": 1932,
-        "bytes": 62853,
-        "sha256": "5afec803ab3cbf445ad2c13323044d7d056f9a989240f61b1750841f51bf4d76"
+        "rules": 2065,
+        "bytes": 67108,
+        "sha256": "f8ea79b7177b4c660c8fbd5293c4094a9c3736be4ad4f7201450558c67fa4b55"
       },
       {
         "url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/Streaming/!CN.list",
@@ -1674,7 +1674,7 @@
         "source": "MetaCubeX/meta-rules-dat: disney",
         "rules": 224,
         "bytes": 4122,
-        "sha256": "507a784631a66f243ea68abb169addf88120959c3827ec0bac7f8dbfbc9e5608"
+        "sha256": "c04c94c5bf3302d9930ee5d8c3a6ae1597e3a6ffcc8e650a6b22fb22175275f0"
       },
       {
         "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/DisneyPlus.list",
@@ -1744,7 +1744,7 @@
       },
       {
         "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/zoom.list",
-        "fetchedUrl": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/zoom.list",
+        "fetchedUrl": "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/zoom.list",
         "source": "MetaCubeX/meta-rules-dat: zoom",
         "rules": 3,
         "bytes": 34,
@@ -1764,7 +1764,7 @@
         "source": "MetaCubeX/meta-rules-dat: category-communication",
         "rules": 160,
         "bytes": 2544,
-        "sha256": "addb77b2b5d4239bfb13ef2ce9a1876fd47d0ad2ada75d2babe636ca767d603d"
+        "sha256": "546b490050637eca7a15e7b0738a8b0bd13bc85e03325ad2d29b593d8c959e94"
       },
       {
         "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/bluesky.list",
@@ -1792,7 +1792,7 @@
       },
       {
         "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/threads.list",
-        "fetchedUrl": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/threads.list",
+        "fetchedUrl": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/threads.list",
         "source": "MetaCubeX/meta-rules-dat: threads",
         "rules": 2,
         "bytes": 27,
@@ -1982,7 +1982,7 @@
         "source": "MetaCubeX/meta-rules-dat: category-dev",
         "rules": 705,
         "bytes": 13225,
-        "sha256": "f5393927151b972a9d41fe75d966039081fb5822ff29dc5ef75fc4f2ee7e4511"
+        "sha256": "e4b40d853bac2c38a09043e96a85b8ff2a914cde412a4f21c7a7f483d84263b5"
       },
       {
         "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/atlassian.list",
@@ -2018,7 +2018,7 @@
       },
       {
         "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/FreeCodeCamp/FreeCodeCamp.yaml",
-        "fetchedUrl": "https://testingcf.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/FreeCodeCamp/FreeCodeCamp.yaml",
+        "fetchedUrl": "https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/FreeCodeCamp/FreeCodeCamp.yaml",
         "source": "blackmatrix7/ios_rule_script: FreeCodeCamp",
         "rules": 1,
         "bytes": 205,
@@ -2026,7 +2026,7 @@
       },
       {
         "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Unity/Unity.yaml",
-        "fetchedUrl": "https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Unity/Unity.yaml",
+        "fetchedUrl": "https://testingcf.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Unity/Unity.yaml",
         "source": "blackmatrix7/ios_rule_script: Unity",
         "rules": 9,
         "bytes": 496,
@@ -2108,7 +2108,7 @@
       },
       {
         "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/cloudflare.list",
-        "fetchedUrl": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/cloudflare.list",
+        "fetchedUrl": "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/cloudflare.list",
         "source": "MetaCubeX/meta-rules-dat: cloudflare",
         "rules": 76,
         "bytes": 1488,
@@ -2124,7 +2124,7 @@
       },
       {
         "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/heroku.list",
-        "fetchedUrl": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/heroku.list",
+        "fetchedUrl": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/heroku.list",
         "source": "MetaCubeX/meta-rules-dat: heroku",
         "rules": 12,
         "bytes": 177,
@@ -2166,17 +2166,17 @@
         "url": "https://raw.githubusercontent.com/ipverse/asn-ip/master/as/20473/ipv4-aggregated.txt",
         "fetchedUrl": "https://testingcf.jsdelivr.net/gh/ipverse/asn-ip@master/as/20473/ipv4-aggregated.txt",
         "source": "ipverse/asn-ip: AS20473 IPv4 aggregated",
-        "rules": 688,
-        "bytes": 10725,
-        "sha256": "94d510b8154f9b8ce690c4f00c514d58939515456e2abb01e17a8b75862585e6"
+        "rules": 839,
+        "bytes": 13147,
+        "sha256": "ae532f4f45e7306b12214a53ae62d182b7925822b050be6ed62bac406a24cc1a"
       },
       {
         "url": "https://raw.githubusercontent.com/ipverse/asn-ip/master/as/20473/ipv6-aggregated.txt",
         "fetchedUrl": "https://testingcf.jsdelivr.net/gh/ipverse/asn-ip@master/as/20473/ipv6-aggregated.txt",
         "source": "ipverse/asn-ip: AS20473 IPv6 aggregated",
-        "rules": 153,
-        "bytes": 2821,
-        "sha256": "f49ff362ea0a2aa215f6c5399a84348051e53266da2d11ada0856001db14bb00"
+        "rules": 149,
+        "bytes": 2747,
+        "sha256": "49b7464af2a492fa522d29c14bc56f8f5c95f9007c785f6864645bbf8258a86d"
       },
       {
         "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Notion/Notion.yaml",
@@ -2252,7 +2252,7 @@
       },
       {
         "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/WIX/WIX.yaml",
-        "fetchedUrl": "https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/WIX/WIX.yaml",
+        "fetchedUrl": "https://testingcf.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/WIX/WIX.yaml",
         "source": "blackmatrix7/ios_rule_script: WIX",
         "rules": 9,
         "bytes": 435,
@@ -2270,7 +2270,7 @@
     "onedrive": [
       {
         "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/onedrive.list",
-        "fetchedUrl": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/onedrive.list",
+        "fetchedUrl": "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/onedrive.list",
         "source": "MetaCubeX/meta-rules-dat: onedrive",
         "rules": 16,
         "bytes": 307,
@@ -2306,9 +2306,9 @@
         "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/category-finance.list",
         "fetchedUrl": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/category-finance.list",
         "source": "MetaCubeX/meta-rules-dat: category-finance",
-        "rules": 664,
-        "bytes": 10347,
-        "sha256": "618b5a9ecead9b4995ce9faa28c005456a11880f24e69e3b1a925f63d550f0bb"
+        "rules": 667,
+        "bytes": 10388,
+        "sha256": "440c5ec0f4a431c19ed9d3cd5e163847defadae99ddd20778ebf08a216e4c335"
       },
       {
         "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/bloomberg.list",
@@ -2334,7 +2334,7 @@
         "source": "MetaCubeX/meta-rules-dat: amazon",
         "rules": 247,
         "bytes": 4437,
-        "sha256": "7302f792b9a57fe2e0e29a213663e975ba4ccd44f1725e6236b5c3b40abbee5c"
+        "sha256": "8d1a975e552d051ac77f78472e31785a8ff08215af6c26bfa2b13057555adbb9"
       },
       {
         "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/shopee.list",
@@ -2422,9 +2422,9 @@
         "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt",
         "fetchedUrl": "https://testingcf.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/proxy.txt",
         "source": "Loyalsoldier/clash-rules: proxy",
-        "rules": 27312,
-        "bytes": 622275,
-        "sha256": "0a9053864bd2ee2a58b66af4d7aacb4ff784e5c452d40979792e2c845cc3e58c"
+        "rules": 27322,
+        "bytes": 622472,
+        "sha256": "6302d3873b84fc92eb4c3f4553db0cb8d97892d7fce718e75182b330edd2c54c"
       },
       {
         "url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Proxy.list",
@@ -2458,8 +2458,8 @@
       "group": "ai",
       "behavior": "domain",
       "format": "mrs",
-      "rules": 228,
-      "bytes": 2717
+      "rules": 229,
+      "bytes": 2703
     },
     "ai-classical": {
       "path": "rules/mihomo/ai-classical.yaml",
@@ -2474,8 +2474,8 @@
       "group": "openai",
       "behavior": "domain",
       "format": "mrs",
-      "rules": 36,
-      "bytes": 595
+      "rules": 37,
+      "bytes": 608
     },
     "openai-ipcidr": {
       "path": "rules/mihomo/openai-ipcidr.mrs",
@@ -2594,8 +2594,8 @@
       "group": "direct",
       "behavior": "domain",
       "format": "mrs",
-      "rules": 1796,
-      "bytes": 14666
+      "rules": 1958,
+      "bytes": 15625
     },
     "direct-ipcidr": {
       "path": "rules/mihomo/direct-ipcidr.mrs",
@@ -2618,16 +2618,16 @@
       "group": "ads",
       "behavior": "domain",
       "format": "mrs",
-      "rules": 123174,
-      "bytes": 1213424
+      "rules": 124452,
+      "bytes": 1232095
     },
     "ads-2": {
       "path": "rules/mihomo/ads-2.mrs",
       "group": "ads",
       "behavior": "domain",
       "format": "mrs",
-      "rules": 123174,
-      "bytes": 1209362
+      "rules": 124452,
+      "bytes": 1223120
     },
     "ads-ipcidr": {
       "path": "rules/mihomo/ads-ipcidr.mrs",
@@ -2690,8 +2690,8 @@
       "group": "apple",
       "behavior": "domain",
       "format": "mrs",
-      "rules": 1673,
-      "bytes": 17749
+      "rules": 1674,
+      "bytes": 17767
     },
     "apple-ipcidr": {
       "path": "rules/mihomo/apple-ipcidr.mrs",
@@ -2754,8 +2754,8 @@
       "group": "youtube",
       "behavior": "domain",
       "format": "mrs",
-      "rules": 181,
-      "bytes": 1407
+      "rules": 182,
+      "bytes": 1413
     },
     "youtube-ipcidr": {
       "path": "rules/mihomo/youtube-ipcidr.mrs",
@@ -2866,8 +2866,8 @@
       "group": "media",
       "behavior": "domain",
       "format": "mrs",
-      "rules": 2219,
-      "bytes": 21491
+      "rules": 2252,
+      "bytes": 21768
     },
     "media-ipcidr": {
       "path": "rules/mihomo/media-ipcidr.mrs",
@@ -2938,8 +2938,8 @@
       "group": "cloud",
       "behavior": "ipcidr",
       "format": "mrs",
-      "rules": 851,
-      "bytes": 5270
+      "rules": 998,
+      "bytes": 5991
     },
     "onedrive": {
       "path": "rules/mihomo/onedrive.mrs",
@@ -2962,8 +2962,8 @@
       "group": "finance",
       "behavior": "domain",
       "format": "mrs",
-      "rules": 962,
-      "bytes": 8573
+      "rules": 965,
+      "bytes": 8583
     },
     "shopping": {
       "path": "rules/mihomo/shopping.mrs",
@@ -2978,8 +2978,8 @@
       "group": "proxy-extra",
       "behavior": "domain",
       "format": "mrs",
-      "rules": 18073,
-      "bytes": 137079
+      "rules": 18041,
+      "bytes": 136849
     },
     "proxy-extra-ipcidr": {
       "path": "rules/mihomo/proxy-extra-ipcidr.mrs",
@@ -3000,25 +3000,25 @@
   },
   "groups": {
     "ai": {
-      "inputRules": 548,
-      "normalizedRules": 342,
-      "duplicateRules": 206,
+      "inputRules": 552,
+      "normalizedRules": 344,
+      "duplicateRules": 208,
       "coveredRules": 44,
-      "crossGroupPruned": 63,
-      "rules": 235,
-      "pruned": 313,
+      "crossGroupPruned": 64,
+      "rules": 236,
+      "pruned": 316,
       "outputs": [
         "ai",
         "ai-classical"
       ]
     },
     "openai": {
-      "inputRules": 82,
-      "normalizedRules": 56,
+      "inputRules": 83,
+      "normalizedRules": 57,
       "duplicateRules": 26,
       "coveredRules": 6,
       "crossGroupPruned": 9,
-      "rules": 41,
+      "rules": 42,
       "pruned": 41,
       "outputs": [
         "openai",
@@ -3077,13 +3077,13 @@
       ]
     },
     "geolocation": {
-      "inputRules": 27268,
-      "normalizedRules": 27268,
+      "inputRules": 27280,
+      "normalizedRules": 27280,
       "duplicateRules": 0,
       "coveredRules": 1,
-      "crossGroupPruned": 27260,
+      "crossGroupPruned": 27272,
       "rules": 7,
-      "pruned": 27261,
+      "pruned": 27273,
       "outputs": [
         "geolocation"
       ]
@@ -3138,13 +3138,13 @@
       ]
     },
     "direct": {
-      "inputRules": 109594,
-      "normalizedRules": 109004,
+      "inputRules": 109639,
+      "normalizedRules": 109049,
       "duplicateRules": 590,
       "coveredRules": 170,
-      "crossGroupPruned": 106985,
-      "rules": 1849,
-      "pruned": 107745,
+      "crossGroupPruned": 106868,
+      "rules": 2011,
+      "pruned": 107628,
       "outputs": [
         "direct",
         "direct-ipcidr",
@@ -3152,13 +3152,13 @@
       ]
     },
     "ads": {
-      "inputRules": 337732,
-      "normalizedRules": 332732,
+      "inputRules": 341099,
+      "normalizedRules": 336099,
       "duplicateRules": 5000,
-      "coveredRules": 86169,
+      "coveredRules": 86980,
       "crossGroupPruned": 0,
-      "rules": 246563,
-      "pruned": 91169,
+      "rules": 249119,
+      "pruned": 91980,
       "outputs": [
         "ads",
         "ads-2",
@@ -3180,13 +3180,13 @@
       ]
     },
     "google": {
-      "inputRules": 1804,
-      "normalizedRules": 1178,
+      "inputRules": 1807,
+      "normalizedRules": 1181,
       "duplicateRules": 626,
       "coveredRules": 74,
-      "crossGroupPruned": 312,
+      "crossGroupPruned": 315,
       "rules": 792,
-      "pruned": 1012,
+      "pruned": 1015,
       "outputs": [
         "google",
         "google-ipcidr",
@@ -3198,9 +3198,9 @@
       "normalizedRules": 3674,
       "duplicateRules": 247,
       "coveredRules": 866,
-      "crossGroupPruned": 157,
-      "rules": 2651,
-      "pruned": 1270,
+      "crossGroupPruned": 156,
+      "rules": 2652,
+      "pruned": 1269,
       "outputs": [
         "apple",
         "apple-ipcidr",
@@ -3221,13 +3221,13 @@
       ]
     },
     "games": {
-      "inputRules": 1887,
+      "inputRules": 1913,
       "normalizedRules": 1001,
-      "duplicateRules": 886,
+      "duplicateRules": 912,
       "coveredRules": 59,
       "crossGroupPruned": 853,
       "rules": 89,
-      "pruned": 1798,
+      "pruned": 1824,
       "outputs": [
         "games",
         "games-ipcidr",
@@ -3235,12 +3235,12 @@
       ]
     },
     "youtube": {
-      "inputRules": 377,
-      "normalizedRules": 188,
+      "inputRules": 378,
+      "normalizedRules": 189,
       "duplicateRules": 189,
       "coveredRules": 2,
       "crossGroupPruned": 1,
-      "rules": 185,
+      "rules": 186,
       "pruned": 192,
       "outputs": [
         "youtube",
@@ -3249,13 +3249,13 @@
       ]
     },
     "telegram": {
-      "inputRules": 142,
-      "normalizedRules": 61,
+      "inputRules": 141,
+      "normalizedRules": 60,
       "duplicateRules": 81,
       "coveredRules": 0,
-      "crossGroupPruned": 1,
+      "crossGroupPruned": 0,
       "rules": 60,
-      "pruned": 82,
+      "pruned": 81,
       "outputs": [
         "telegram",
         "telegram-ipcidr",
@@ -3315,13 +3315,13 @@
       ]
     },
     "media": {
-      "inputRules": 5490,
-      "normalizedRules": 3735,
-      "duplicateRules": 1755,
-      "coveredRules": 115,
-      "crossGroupPruned": 832,
-      "rules": 2788,
-      "pruned": 2702,
+      "inputRules": 5623,
+      "normalizedRules": 3773,
+      "duplicateRules": 1850,
+      "coveredRules": 119,
+      "crossGroupPruned": 833,
+      "rules": 2821,
+      "pruned": 2802,
       "outputs": [
         "media",
         "media-ipcidr",
@@ -3367,12 +3367,12 @@
       ]
     },
     "cloud": {
-      "inputRules": 1350,
-      "normalizedRules": 1344,
+      "inputRules": 1497,
+      "normalizedRules": 1491,
       "duplicateRules": 6,
       "coveredRules": 3,
       "crossGroupPruned": 176,
-      "rules": 1165,
+      "rules": 1312,
       "pruned": 185,
       "outputs": [
         "cloud",
@@ -3393,12 +3393,12 @@
       ]
     },
     "finance": {
-      "inputRules": 974,
-      "normalizedRules": 971,
+      "inputRules": 977,
+      "normalizedRules": 974,
       "duplicateRules": 3,
       "coveredRules": 2,
       "crossGroupPruned": 7,
-      "rules": 962,
+      "rules": 965,
       "pruned": 12,
       "outputs": [
         "finance"
@@ -3417,13 +3417,13 @@
       ]
     },
     "proxy-extra": {
-      "inputRules": 27830,
-      "normalizedRules": 27424,
+      "inputRules": 27840,
+      "normalizedRules": 27434,
       "duplicateRules": 406,
       "coveredRules": 18,
-      "crossGroupPruned": 9330,
-      "rules": 18076,
-      "pruned": 9754,
+      "crossGroupPruned": 9372,
+      "rules": 18044,
+      "pruned": 9796,
       "outputs": [
         "proxy-extra",
         "proxy-extra-ipcidr",
@@ -3433,13 +3433,13 @@
   },
   "summary": {
     "groups": 33,
-    "inputRules": 637612,
-    "normalizedRules": 625522,
-    "duplicateRules": 12090,
-    "coveredRules": 87687,
-    "rules": 391354,
-    "crossGroupPruned": 146481,
-    "crossGroupRules": 134474,
-    "crossGroupDuplicateOccurrences": 146482
+    "inputRules": 641363,
+    "normalizedRules": 629150,
+    "duplicateRules": 12213,
+    "coveredRules": 88502,
+    "rules": 394227,
+    "crossGroupPruned": 146421,
+    "crossGroupRules": 134369,
+    "crossGroupDuplicateOccurrences": 146422
   }
 }
